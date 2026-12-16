@@ -412,5 +412,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0181-employees-earning-more-than-their-managers](https://github.com/karthik-AG-21/leetcode-solution/tree/master/0181-employees-earning-more-than-their-managers) |
+| [1251-average-selling-price](https://github.com/karthik-AG-21/leetcode-solution/tree/master/1251-average-selling-price) |
 | [1484-group-sold-products-by-the-date](https://github.com/karthik-AG-21/leetcode-solution/tree/master/1484-group-sold-products-by-the-date) |
 <!---LeetCode Topics End-->
